@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Teju Akka ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#fff0f5;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+}
+.box{
+  background:white;
+  padding:25px;
+  border-radius:20px;
+  width:330px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+button{
+  padding:10px 20px;
+  margin:8px;
+  border:none;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+}
+.yes{background:#ff4d6d;color:white;}
+.no{background:#999;color:white;}
+.heart{
+  font-size:80px;
+  animation:beat 1s infinite;
+}
+@keyframes beat{
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.2);}
+}
+video,img{
+  width:100%;
+  border-radius:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box" id="content"></div>
+
+<script>
+const c = document.getElementById("content");
+
+/* START */
+function start(){
+  c.innerHTML = `
+  <h2>Hey Cutieeeeeeee ❤️</h2>
+  <p>Here is a small message for you.....<br>Do you wanna see it??</p>
+  <button class="yes" onclick="q1()">Yes</button>
+  <button class="no" onclick="noStart()">No</button>`;
+}
+start();
+
+/* NO AT START */
+function noStart(){
+  c.innerHTML = `
+  <p>
+  Em akkaaa....<br>
+  Nitho mundhu laga matladanu ani anukoni "NO" ani click chesava 😒<br>
+  Adhi jargadhu le Teju akkaa 🥹
+  </p>
+  <button class="yes" onclick="start()">Try again</button>`;
+}
+
+/* Q1 */
+function q1(){
+  c.innerHTML = `
+  <p>Niku nijanga nenu rasindhi chudali ani undha akka ??</p>
+  <button class="yes" onclick="q2()">Yes</button>
+  <button class="no" onclick="noQ1()">No</button>`;
+}
+
+function noQ1(){
+  c.innerHTML = `
+  <p>
+  Inka namakam raledha ah Teju akkaa....<br>
+  Eesariki nanu nammu pleasee 🥹
+  </p>
+  <button class="yes" onclick="q1()">Okay</button>`;
+}
+
+/* Q2 */
+function q2(){
+  c.innerHTML = `
+  <p>Nenu rasindhi chupinchena akkaa.....??</p>
+  <button class="yes" onclick="q3()">Yes</button>
+  <button class="no" onclick="noQ2()">No</button>`;
+}
+
+function noQ2(){
+  c.innerHTML = `
+  <p>
+  Endhi Teju akka nuvu inthala aduguthuna kadha chudamani......<br>
+  chudachu kadha plssss 🥹
+  </p>
+  <button class="yes" onclick="q1()">Ok</button>`;
+}
+
+/* Q3 */
+function q3(){
+  c.innerHTML = `
+  <p>chupinchesthunaaaa akkaaaaa....</p>
+  <button class="yes" onclick="heart()">Yes</button>`;
+}
+
+/* HEART */
+function heart(){
+  c.innerHTML = `
+  <div class="heart">❤️</div>
+  <p>Idhigo akka na heart tesko....... Niku eyyyyyyyyyyyy</p>
+  <button class="yes" onclick="joke()">Click here</button>`;
+}
+
+function joke(){
+  c.innerHTML = `
+  <p>
+  Ok urike joke chesa 😄<br>
+  Ante na heart nikosam ey akkkaaaa kani idhi kadhu akka message
+  </p>
+  <button class="yes" onclick="openMsg()">Click here to open</button>`;
+}
+
+/* MESSAGE */
+function openMsg(){
+  c.innerHTML = `
+  <p style="text-align:left">
+  Hiiiiiiii Teju Akkaaa ❤️<br><br>
+  Firstly Thank you so much akka nakosam ah reel chesinadhuku.<br><br>
+  Nijanga nenu asalu expect cheyala nuvu chesthav ani.<br><br>
+  Appudu nuvu cheppav kadha naku —
+  "Emo Umika I like seeing you smile because of me" ani.<br><br>
+  Ah moment lo nenu already gaali lo unna akka 💖. Inka sudden ga nuvu ee msg petesariki nenu inka gaali loki egiripoyina akkaaaaa.<br><br>
+  Once again Thank you so much Teju Akkaaa.<br><br>
+  Idhi antha nenu cheppali anukunadhi kani,
+  nuvu chudali anukunadhi kavala akkaa?
+  </p>
+  <button class="yes" onclick="challenge()">Click Here</button>`;
+}
+
+/* CHALLENGE */
+function challenge(){
+  c.innerHTML = `
+  <p>
+  Nuvu nenu rasindhi chadavli ante.....<br>
+  Miru marchipoyina oka vishyani chesthe
+  appudu miku nenu rasindhi pedatha Tejuuuuu garuuuu.Em ayiuntadho alochinchadi.....
+  </p>
+  <button class="yes" onclick="thinkPage()">Think</button>`;
+}
+
+/* THINK PAGE */
+function thinkPage(){
+  c.innerHTML = `
+  <p>Alochisthunavaaaaa akkkaaa 🤔</p>
+  <button class="yes" onclick="nextThink()">Next</button>`;
+}
+
+/* NEXT THINK */
+function nextThink(){
+  c.innerHTML = `
+  <p>
+  Nuvu alochinchi waste le akka....<br>
+  niku elago gurthu undadhu 😌<br>
+  nene cheptha
+  </p>
+  <button class="yes" onclick="video()">Yes</button>
+  <button class="no" onclick="noTrust()">No</button>`;
+}
+
+/* NO TRUST */
+function noTrust(){
+  c.innerHTML = `
+  <p>
+  Em akkkaaaaa 😤<br>
+  malli namakam poyindha?
+  </p>
+  <button class="yes" onclick="thinkPage()">Go back</button>`;
+}
+
+/* VIDEO */
+function video(){
+  c.innerHTML = `
+  <video controls autoplay>
+    <source src="video.mp4" type="video/mp4">
+  </video>
+  <button class="yes" onclick="love()">Continue ❤️</button>`;
+}
+
+/* LOVE PAGE */
+function love(){
+  c.innerHTML = `
+  <img src="teju.jpg">
+  <h2>Loveeeee Youuuuuuuuuuuuuuu ❤️</h2>
+  <p>Teju Akka 💖</p>`;
+}
+</script>
+
+</body>
+</html>
